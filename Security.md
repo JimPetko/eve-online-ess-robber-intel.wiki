@@ -6,6 +6,8 @@ Report security problems privately through GitHub's private vulnerability report
 2. Click **Report a vulnerability**, or go straight to the [new advisory form](https://github.com/JimPetko/eve-online-ess-robber-intel/security/advisories/new).
 3. Describe the problem, the steps to reproduce it, and what an attacker could do with it.
 
+The repository's [SECURITY.md](https://github.com/JimPetko/eve-online-ess-robber-intel/blob/main/SECURITY.md) is the authoritative policy: scope, the email fallback, and the security model.
+
 Do not open a public issue or pull request for a vulnerability. To reproduce a problem, run your own copy. [Development](Development#run-it-locally) explains how.
 
 ## What the site protects
